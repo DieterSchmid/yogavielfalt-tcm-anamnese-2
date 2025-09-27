@@ -2,35 +2,71 @@
   "MNA_SF": {
     "note": "Bitte lizenzierten MNA‑SF Wortlaut einfügen (Urheberrecht beachten).",
     "items": [
-      "Item 1 – (lizenzierten Wortlaut einfügen)",
-      "Item 2 – (lizenzierten Wortlaut einfügen)",
-      "Item 3 – (lizenzierten Wortlaut einfügen)",
-      "Item 4 – (lizenzierten Wortlaut einfügen)",
-      "Item 5 – (lizenzierten Wortlaut einfügen)",
-      "Item 6 – (lizenzierten Wortlaut einfügen)"
+      "Item 1 –  Hat der Patient während der letzten 3 Monate wegen Appetitverlust, Verdauungsproblemen,    
+      Schwierigkeiten beim Kauen oder Schlucken weniger gegessen? 
+0 = starke Abnahme der Nahrungsaufnahme 
+1 = leichte Abnahme der Nahrungsaufnahme 
+2 = keine Abnahme der Nahrungsaufnahme ",
+      "Item 2 –   Gewichtsverlust in den letzten 3 Monaten 
+0 = Gewichtsverlust > 3 kg 
+1 = nicht bekannt 
+2 = Gewichtsverlust zwischen 1 und 3 kg 
+3 = kein Gewichtsverlust",
+      "Item 3 –  Mobilität 
+0 = bettlägerig oder in einem Stuhl mobilisiert 
+1 = in der Lage, sich in der Wohnung zu bewegen 
+2 = verlässt die Wohnung",
+      "Item 4 – Akute Krankheit oder psychischer Stress während der letzten 3 Monate? 
+0 = ja  2 = nein ",
+      "Item 5 –  Neuropsychologische Probleme 
+0 = schwere Demenz oder Depression 
+1 = leichte Demenz 
+2 = keine psychologischen Probleme",
+      "Item 6 –  Body Mass Index (BMI): Körpergewicht in kg / (Körpergröße     in m)          2  
+0 = BMI < 19 
+1 = 19 ≤ BMI < 21 
+2 = 21 ≤ BMI < 23 
+3 = BMI ≥ 23"
     ]
   },
   "TFEQ_R18": {
     "note": "Bitte lizenzierten TFEQ‑R18 Wortlaut einfügen (Urheberrecht beachten).",
     "items": [
-      "Item 1 – (lizenzierten Wortlaut einfügen)",
-      "Item 2 – (lizenzierten Wortlaut einfügen)",
-      "Item 3 – (lizenzierten Wortlaut einfügen)",
-      "Item 4 – (lizenzierten Wortlaut einfügen)",
-      "Item 5 – (lizenzierten Wortlaut einfügen)",
-      "Item 6 – (lizenzierten Wortlaut einfügen)",
-      "Item 7 – (lizenzierten Wortlaut einfügen)",
-      "Item 8 – (lizenzierten Wortlaut einfügen)",
-      "Item 9 – (lizenzierten Wortlaut einfügen)",
-      "Item 10 – (lizenzierten Wortlaut einfügen)",
-      "Item 11 – (lizenzierten Wortlaut einfügen)",
-      "Item 12 – (lizenzierten Wortlaut einfügen)",
-      "Item 13 – (lizenzierten Wortlaut einfügen)",
-      "Item 14 – (lizenzierten Wortlaut einfügen)",
-      "Item 15 – (lizenzierten Wortlaut einfügen)",
-      "Item 16 – (lizenzierten Wortlaut einfügen)",
-      "Item 17 – (lizenzierten Wortlaut einfügen)",
-      "Item 18 – (lizenzierten Wortlaut einfügen)"
+      "Item 1 – Wenn ich ein köstliches Essen rieche, fällt es mir sehr schwer, nicht zu essen, selbst wenn ich gerade eine Mahlzeit beendet habe.
+Stimmt genau (4) / stimmt überwiegend (3) / stimmt eher nicht (2) / stimmt überhaupt nicht (1)",
+      "Item 2 – Ich nehme mir absichtlich kleine Portionen, um mein Gewicht zu kontrollieren.
+Stimmt genau (4) / stimmt überwiegend (3) / stimmt eher nicht (2) / stimmt überhaupt nicht (1)",
+      "Item 3 – Wenn ich mich ängstlich fühle, ertappe ich mich beim Essen.
+Stimmt genau (4) / stimmt überwiegend (3) / stimmt eher nicht (2) / stimmt überhaupt nicht (1)",
+      "Item 4 – Manchmal, wenn ich anfange zu essen, kann ich einfach nicht mehr aufhören.
+Stimmt genau (4) / stimmt überwiegend (3) / stimmt eher nicht (2) / stimmt überhaupt nicht (1)",
+      "Item 5 – Wenn jemand in meiner Nähe isst, macht mich das oft so hungrig, dass ich ebenfalls esse.
+Stimmt genau (4) / stimmt überwiegend (3) / stimmt eher nicht (2) / stimmt überhaupt nicht (1)",
+      "Item 6 – Wenn ich traurig bin, esse ich oft zu viel.
+Stimmt genau (4) / stimmt überwiegend (3) / stimmt eher nicht (2) / stimmt überhaupt nicht (1)",
+      "Item 7 – Wenn ich eine richtige Delikatesse sehe, bekomme ich oft so starken Hunger, dass ich sofort essen muss.
+Stimmt genau (4) / stimmt überwiegend (3) / stimmt eher nicht (2) / stimmt überhaupt nicht (1)",
+      "Item 8 – Ich werde so hungrig, dass mein Magen mir oft wie ein Fass ohne Boden vorkommt.
+Stimmt genau (4) / stimmt überwiegend (3) / stimmt eher nicht (2) / stimmt überhaupt nicht (1)",
+      "Item 9 – Ich bin immer hungrig, daher fällt es mir schwer, mit dem Essen aufzuhören, bevor mein Teller leer ist.
+Stimmt genau (4) / stimmt überwiegend (3) / stimmt eher nicht (2) / stimmt überhaupt nicht (1)",
+      "Item 10 – Wenn ich mich einsam fühle, tröste ich mich mit Essen.
+Stimmt genau (4) / stimmt überwiegend (3) / stimmt eher nicht (2) / stimmt überhaupt nicht (1)",
+      "Item 11 – Ich halte mich bei Mahlzeiten bewusst zurück, um nicht zuzunehmen.
+Stimmt genau (4) / stimmt überwiegend (3) / stimmt eher nicht (2) / stimmt überhaupt nicht (1)",
+      "Item 12 – Ich esse bestimmte Lebensmittel nicht, weil sie mich dick machen.
+Stimmt genau (4) / stimmt überwiegend (3) / stimmt eher nicht (2) / stimmt überhaupt nicht (1)",
+      "Item 13 – Ich bin immer hungrig genug, um jederzeit essen zu können.
+Stimmt genau (4) / stimmt überwiegend (3) / stimmt eher nicht (2) / stimmt überhaupt nicht (1)",
+      "Item 14 – Wie oft fühlen Sie sich hungrig?
+Nur zu den Mahlzeiten (1) / manchmal zwischen den Mahlzeiten (2) / oft zwischen den Mahlzeiten (3) / fast immer (4)",
+      "Item 15 – Wie häufig vermeiden Sie es, verlockende Lebensmittel „auf Vorrat“ zu kaufen?
+Fast nie (1) / selten (2) / manchmal (3) / fast immer (4)",
+      "Item 16 – Wie wahrscheinlich ist es, dass Sie bewusst weniger essen, als Sie möchten?
+Unwahrscheinlich (1) / wenig wahrscheinlich (2) / ziemlich wahrscheinlich (3) / sehr wahrscheinlich (4)",
+      "Item 17 – Kommt es vor, dass Sie Essanfälle haben, obwohl Sie nicht hungrig sind?
+Nie (1) / selten (2) / manchmal (3) / mindestens einmal pro Woche (4)",
+      "Item 18 – Auf einer Skala von 1 bis 8, wobei 1 bedeutet, dass Sie keinerlei Zurückhaltung beim Essen üben (essen, was Sie wollen, wann Sie wollen) und 8 bedeutet, dass Sie vollständig restriktiv sind (ständig die Nahrungsaufnahme einschränken und niemals „nachgeben“), welche Zahl würden Sie sich selbst geben?"
     ]
   }
 }
