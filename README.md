@@ -5,14 +5,14 @@
 
 ## Features
 - **Patientendaten** (Vorname, Alter, Geschlecht, Größe, Gewicht, Beruf)
-- **MNA‑SF** *(Punkteeingabe; lizenzierten Wortlaut bitte selbst einfügen)*
-- **TFEQ‑R18** *(Likert 1–4; lizenzierten Wortlaut bitte selbst einfügen)*
+- **MNA‑SF** *(Punkteeingabe)*
+- **TFEQ‑R18** *(Likert 1–4)*
 - **TCM Fünf‑Elemente Selbsttest** mit **25 Items je Element** (Likert **0–4**)
 - **3‑Tage‑Ernährungsprotokoll**
 - **Auswertung/Report** inkl. Empfehlungen (Ernährung, Verhalten, TCM)
 - **E‑Mail‑Versand** des Reports via **SMTP/Nodemailer**
 
-> **Urheberrecht:** Original‑Itemtexte von MNA‑SF/TFEQ‑R18 sind **nicht** enthalten. Trage deinen lizenzierten Wortlaut in `src/forms.json` ein **oder** lege offizielle PDFs in `public/forms/` ab.
+> **Urheberrecht:** Yogavielfalt
 
 ---
 
@@ -75,7 +75,7 @@ git push -u origin main
 │   ├── App.tsx                  # UI & Logik
 │   ├── main.tsx
 │   ├── styles.css               # Tailwind
-│   ├── forms.json               # Platzhalter für lizenzierten Wortlaut
+│   ├── forms.json               # Platzhalter für Wortlaut
 │   └── tcm.ts                   # 5×25 Items, Scoring, Empfehlungen
 ├── index.html
 ├── package.json
@@ -100,4 +100,4 @@ git push -u origin main
 
 ## Haftungsausschluss
 - Die TCM‑Empfehlungen dienen der Orientierung (Ernährungsberatung) und ersetzen keine medizinische Behandlung/Diagnose.
-- Beachte berufsrechtliche Vorgaben in deinem Land.
+- Beachte berufsrechtliche Vorgaben.
